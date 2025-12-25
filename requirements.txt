@@ -1,0 +1,5 @@
+gymnasium[box2d]==0.29.1
+# torch 
+numpy==1.26.2
+matplotlib==3.8.2
+swig
